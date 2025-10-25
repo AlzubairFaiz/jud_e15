@@ -1,0 +1,43 @@
+name: jud_e15
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.2.8+4
+  path: ^1.8.2
+  shared_preferences: ^2.0.15
+  speech_to_text: ^7.3.0
+  printing: ^5.12.0
+  pdf: ^3.10.7
+  usb_serial: ^0.5.0
+  permission_handler: ^11.0.1
+  android_intent_plus: ^4.0.2
+  device_info_plus: ^9.1.0
+  flutter_pdfview: ^1.3.2
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # الخطوط المخصصة
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700

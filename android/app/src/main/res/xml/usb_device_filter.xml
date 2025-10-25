@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- مطابقة حسب Class الطابعات -->
+    <usb-device class="7" />
+    <!-- USB_CLASS_PRINTER -->
+    
+    <!-- تحديد Vendor HP -->
+    <usb-device vendor-id="1008"/>
+    <!-- HP = 0x03F0 -->
+</resources>

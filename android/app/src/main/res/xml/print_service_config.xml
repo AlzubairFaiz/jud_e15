@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<print-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:vendor="قضاء السودان"
+    android:addPrintersActivity="com.example.jud_e15.PrinterSetupActivity"
+    android:settingsActivity="com.example.jud_e15.PrinterSettingsActivity" />
